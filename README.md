@@ -1,6 +1,6 @@
 # Companion Code Repository: AI Agents for Vibe Coders
 
-Official companion code for *AI Agents for Vibe Coders: Build, Control, and Debug Real AI Agent Systems* by Nathan Tran.
+Official [companion code](https://github.com/Fieldwork-Editorial/ai-agents-for-vibe-coders-labs) for *AI Agents for Vibe Coders: Build, Control, and Debug Real AI Agent Systems* by Nathan Tran.
 
 Every chapter example runs locally and offline with deterministic fixtures, so you can run all 11 chapters and the full test suite immediately without an API key. Chapter 2 also includes the optional live OpenAI adapter (`ch02/relay_live.py`) if you want to test against a hosted model.
 
